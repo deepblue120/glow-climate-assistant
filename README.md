@@ -3,14 +3,14 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.9.0, bisher nur mit Beispieldaten geprüft.
+Stand: 0.9.1, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
 ## Seiten
 
 - **Übersicht:** Titelleiste, alle Räume als große Zeilen je Etage in zwei Spalten (Ist, Soll, Feuchte), Symbole für Fenster und Rollläden, Therme mit Betriebsart und
-  24-h-Verlauf (Vorlauf, Rücklauf, Außen, Brauchwasser), Raumluft; passt auf eine Bildschirmseite
+  24-h-Verlauf (Vorlauf, Rücklauf, Außen, Brauchwasser); Haus-Score in der Kopfzeile; passt auf eine Bildschirmseite
 - **Räume:** Titelleiste (Außen, Ø Haus, Winter/Sommer, Therme, Wärmebedarf, Verbrauch, Fenster, Urlaub wenn aktiv, Hinweise),
   Filter nach Etage, „Heizt“ und „Standby“, Raumliste, gewählter Raum mit Bedienung, 24-h-Verlauf und heutiger Zeitplan,
   je mit Balken für Heizen/Standby und offene Fenster; je Thermostat Zustand, Temperatur und Name des Zeitplans
