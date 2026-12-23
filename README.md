@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.8.0, bisher nur mit Beispieldaten geprüft.
+Stand: 0.8.1, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
@@ -20,7 +20,7 @@ Stand: 0.8.0, bisher nur mit Beispieldaten geprüft.
 
 Die Auswertung der Heizung liefert Climate Assistant nur an Administratoren.
 
-Die Übersicht zeigt nur Räume, deren Bereich einer Etage zugeordnet ist, und keinen Bereich „Haus“ ohne Thermostat.
+Die Übersicht zeigt nur Räume, deren Bereich einer Etage zugeordnet ist, und weder die Etage noch den Bereich „Haus“.
 Räume ohne Thermostat erscheinen auf der Übersicht mit Temperatur und Feuchte, wenn ihr Bereich eine Temperatur
 zugewiesen hat, ein Fühler in Climate Assistant beobachtet wird oder ein Gerät im Bereich beides misst.
 
