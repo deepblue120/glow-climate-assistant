@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.10.0, bisher nur mit Beispieldaten geprüft.
+Stand: 0.11.0, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
@@ -43,6 +43,10 @@ type: custom:climate-assistant-glow
 # therme:             # nur nötig, wenn in Climate Assistant nicht eingetragen
 #   return: sensor.ruecklauf      # auch: flow, dhw, outdoor, power, state
 ```
+
+## Statistik
+
+Reiter „Statistik“: Heizzeit und Brennerstarts je Tag, Woche oder Monat (Administratoren, aus der Auswertung der Integration), Heizzeit je Raum der letzten 14 Tage und Heizen nach Uhrzeit der letzten 7 Tage (aus dem Verlauf von Home Assistant, der standardmäßig 10 Tage zurückreicht).
 
 ## Symbole
 
