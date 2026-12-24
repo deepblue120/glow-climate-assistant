@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.13.1, bisher nur mit Beispieldaten geprüft.
+Stand: 0.13.2, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
@@ -50,7 +50,7 @@ Reiter „Statistik“: Heizzeit und Brennerstarts je Tag, Woche oder Monat (Adm
 
 ## Geräte
 
-Reiter „Geräte“: alle in Climate Assistant eingetragenen Entitäten (dazu die automatisch aus dem Bereich genutzten Feuchtesensoren) mit Wert, Batterie und letzter Meldung, filterbar nach Etage, Raum, Gerätetyp und Problem.
+Reiter „Geräte“: alle in Climate Assistant eingetragenen Entitäten (dazu die automatisch aus dem Bereich genutzten Feuchtesensoren und die Sensoren der Räume ohne Thermostat) mit Wert, Batterie und letzter Meldung, filterbar nach Etage, Raum, Gerätetyp und Problem.
 
 ## Symbole
 
