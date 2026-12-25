@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.20.1, bisher nur mit Beispieldaten geprüft.
+Stand: 0.21.0, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
@@ -15,7 +15,13 @@ Stand: 0.20.1, bisher nur mit Beispieldaten geprüft.
   Filter nach Etage, „Heizt“ und „Standby“, Raumliste, gewählter Raum mit Bedienung, 24-h-Verlauf und heutiger Zeitplan,
   je mit Balken für Heizen/Standby und offene Fenster; je Thermostat Zustand, Temperatur und Name des Zeitplans
   Jeder Zeitplan hat eine eigene Farbe; Fenster- und Rollladenstatus stehen je Raum in der Liste und in der Raumkarte
-- **Heizung:** Gas je Tag, aktuelle Werte, Empfehlungen, Temperatur im Haus
+- **Heizung:** mit Unterseiten
+  - *Übersicht:* aktuelle Werte, Bewertung, Gas je Tag, Empfehlungen, Wärmebedarf je Raum
+  - *Verbessern:* Vorschläge, Aufgaben, „Was wäre wenn?“, Wirkung von Änderungen und Maßnahmen
+  - *Räume & Analyse:* Ventil, Aufheizen, Auskühlen, Fenster je Thermostat, Vergleich, Heizlast
+  - *Heizkörper:* Leistung gegen Bedarf und nötiger Vorlauf (braucht Typ, Maße und Raumgröße in Climate Assistant)
+  - *Gebäude & Daten:* Kennzahlen, Jahresvergleich, Datenbasis, CSV und Datensicherung
+  - *Diagnose:* was die Auswertung gerade sieht
 - **Rollläden** (nur wenn Climate Assistant welche steuert) und **Protokoll**
 
 Die Auswertung der Heizung liefert Climate Assistant nur an Administratoren.
@@ -65,3 +71,7 @@ Fenster und Rollläden: Iconaut und Uix Icons, MIT-Lizenz (`dist/LICENSE-icons.t
 ## Schrift
 
 Outfit, SIL Open Font License 1.1 (`dist/OFL-Outfit.txt`), in der Datei eingebettet.
+
+## Herkunft der Rechenwege
+
+Die Berechnungen für Heizkörper, Heizlast und „Was wäre wenn?“ sowie die zugehörigen Hinweistexte stammen aus [weskona/climate-assistant](https://github.com/weskona/climate-assistant) (MIT License, Copyright (c) 2026 weskona).
