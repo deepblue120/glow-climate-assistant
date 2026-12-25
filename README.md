@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Integration [Climate Assistant](https://github.com/weskona/climate-assistant).
 Räume und Etagen kommen aus den Bereichen und Etagen von Home Assistant, es ist nichts einzutragen.
 
-Stand: 0.15.1, bisher nur mit Beispieldaten geprüft.
+Stand: 0.16.0, bisher nur mit Beispieldaten geprüft.
 
 ![Übersicht](docs/uebersicht.png)
 
@@ -55,6 +55,8 @@ Reiter „Geräte“: alle in Climate Assistant eingetragenen Entitäten (dazu d
 ## Protokoll
 
 Filterbar nach Gerät, Kategorie und Suchwort, mit deutschen Texten aus Climate Assistant.
+
+Markisen werden getrennt von den Rollläden gezeigt („eingefahren“ / „ausgefahren“). Erkannt werden sie an der Geräteklasse, der Markisen-Einstellung der Integration oder dem Namen; sonst hilft die Kartenoption `awnings: [cover.…]`.
 
 ## Symbole
 
